@@ -1,0 +1,4 @@
+N,full_mesh_message_count_analytic,kind
+4,12,analytique seulement; ne décrit pas toutes phases PBFT
+16,240,analytique seulement; ne décrit pas toutes phases PBFT
+64,4032,analytique seulement; ne décrit pas toutes phases PBFT

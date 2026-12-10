@@ -1,0 +1,3 @@
+primitive,n,p50_ns,p95_ns,source
+SHA-256,1000,1121.0,2116.05,local Python loop time
+HMAC-SHA256,1000,3692.5,3863.1499999999996,local Python loop time

@@ -1,0 +1,8 @@
+seed,test,assertions_passed,evidence
+20261110,T1 / R2.6 final comparison,True,30 clean controls pass; 30 tampered final comparisons fail
+20261110,T2 / R2.4 stalled verifier,True,7/7 independent verifiers complete; ordered timeout bounded
+20261110,T3 / R2.3 omitted share,True,240 omissions alert; gated target attempts rejected; unprotected target set accepted
+20261110,T4 / R1.3 provenance,True,unavailable: executing notebook file could not be located
+20261110,T5 / R1.7 measured local HMAC E2,True,"1600 local operations; p50=3838 ns, p95=6996 ns, p99=19840 ns"
+20261110,T6 / R1.6 elapsed E1,True,120/120 scripted fault detections; monotonic elapsed times exported
+20261110,T7 / R2.7 additive matched baseline,True,55 pairs × 80 trials × 3 corruption settings; side-by-side summary rows=330

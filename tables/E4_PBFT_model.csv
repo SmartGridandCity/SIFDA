@@ -1,0 +1,4 @@
+N,messages_model,synthetic_latency_ms,kind
+4,12,23.807333602810385,"SIMPLIFIED COUNTING MODEL: N(N-1) illustrative full-mesh count; PBFT has multiple phases, typically O(N^2) messages per request; not an implementation"
+16,240,476.14667205620765,"SIMPLIFIED COUNTING MODEL: N(N-1) illustrative full-mesh count; PBFT has multiple phases, typically O(N^2) messages per request; not an implementation"
+64,4032,7999.264090544289,"SIMPLIFIED COUNTING MODEL: N(N-1) illustrative full-mesh count; PBFT has multiple phases, typically O(N^2) messages per request; not an implementation"

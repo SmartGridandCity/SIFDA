@@ -1,0 +1,19 @@
+{
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "sched_getaffinity_cpus": [
+    0,
+    1
+  ],
+  "seed": 20261126,
+  "thread_reps_per_mode": 200,
+  "multiprocess_reps_per_mode": 120,
+  "scaling_reps_per_k_mode": 30,
+  "warmups_discarded_per_mode": 1,
+  "bootstrap_resamples": 2000,
+  "timestamp_utc": "2026-12-10T11:45:37.323583+00:00",
+  "gil_note": "Thread runs share the CPython GIL; busy spins can contend for it. This is a synchronization microbenchmark, not CPU-parallel throughput.",
+  "clock_note": "On Linux, perf_counter_ns uses a system-wide monotonic clock (CLOCK_MONOTONIC), making same-host cross-process timestamp subtraction comparable. Verify platform behavior before interpreting elsewhere.",
+  "interpretation_scope": "Not protocol latency; not network latency; not distributed shared memory; scaling is a synthetic thread wake-all analogue, not a recomputation of E3."
+}

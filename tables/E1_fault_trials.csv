@@ -1,0 +1,121 @@
+seed,scenario,detected,detection_steps,alert_mode,source
+20261110,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261110,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261110,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261110,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261111,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261111,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261111,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261111,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261112,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261112,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261112,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261112,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261113,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261113,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261113,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261113,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261114,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261114,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261114,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261114,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261115,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261115,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261115,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261115,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261116,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261116,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261116,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261116,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261117,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261117,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261117,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261117,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261118,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261118,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261118,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261118,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261119,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261119,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261119,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261119,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261120,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261120,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261120,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261120,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261121,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261121,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261121,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261121,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261122,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261122,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261122,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261122,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261123,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261123,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261123,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261123,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261124,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261124,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261124,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261124,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261125,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261125,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261125,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261125,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261126,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261126,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261126,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261126,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261127,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261127,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261127,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261127,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261128,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261128,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261128,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261128,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261129,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261129,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261129,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261129,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261130,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261130,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261130,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261130,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261131,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261131,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261131,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261131,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261132,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261132,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261132,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261132,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261133,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261133,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261133,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261133,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261134,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261134,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261134,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261134,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261135,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261135,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261135,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261135,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261136,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261136,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261136,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261136,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261137,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261137,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261137,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261137,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261138,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261138,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261138,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261138,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation
+20261139,missing-data,True,8,TIMEOUT,deterministic state-machine simulation
+20261139,tampering,True,1,GATE_REJECT_TAMPERING,deterministic state-machine simulation
+20261139,replay,True,2,CAS_REJECT,deterministic state-machine simulation
+20261139,out-of-order write,True,1,CAS_REJECT,deterministic state-machine simulation

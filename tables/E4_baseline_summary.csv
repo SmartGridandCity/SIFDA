@@ -1,0 +1,7 @@
+N,method,kind,p50_ms,p95_ms,n
+4,"Ed25519 individual sign+verify, locally measured",temps local de boucle Python,0.8303035000000001,1.7624243999999987,12
+4,HMAC-SHA256 per writer,temps local de boucle Python,0.018112499999999997,0.0379734,12
+16,"Ed25519 individual sign+verify, locally measured",temps local de boucle Python,3.2816935000000003,3.6170177999999997,12
+16,HMAC-SHA256 per writer,temps local de boucle Python,0.06254599999999999,0.0743937,12
+64,"Ed25519 individual sign+verify, locally measured",temps local de boucle Python,13.234825,13.710997449999999,12
+64,HMAC-SHA256 per writer,temps local de boucle Python,0.242423,0.2506488,12

@@ -1,0 +1,8 @@
+family,who verifies,verification frequency,lost share,public target,evidence
+SIFDA v2 simulated gate,node share service + gate; final local check,N ordered writes + parallel local checks,missing share => timeout/alert; no reconstruction,yes (target chain),simulation only
+Individual Ed25519 signatures,each public-key verifier,N signature verifications,missing signature rejected; threshold requires separate policy,message public,primitive locale uniquement si disponible; la comparaison de famille reste qualitative
+BLS aggregate multisignature,aggregate verifier,usually one aggregate verification; N signing contributions,missing signer invalid unless scheme threshold variant,message public,qualitatif; aucune mesure BLS dans ce notebook
+Schnorr multisignature,aggregate verifier,one aggregate verification plus protocol-dependent signing rounds,missing signer aborts or threshold variant,message public,analytical; reference [À VÉRIFIER]
+Threshold signatures,any verifier of threshold signature,one signature verification after threshold shares,t shares sufficient; below threshold no signature,message public,qualitative; specific scheme dependent
+PVSS,participants verify dealer proofs; reconstruction qualified set,proof checks per share/participant,lost share tolerated only within threshold parameters,commitments/public proofs,qualitative; [À VÉRIFIER]
+PBFT model,replicas/quorum,"multiple phases, typically O(N^2) messages per request in simplified model",tolerates f subject to N≥3f+1 (specific assumptions),replicated state,message/latency model only

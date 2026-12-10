@@ -1,0 +1,13 @@
+draw,p,N,k,Delta_seconds_monotonic,H,detection_rate,false_positive_cycle_rate_local_proxy,latency_samples,interpretation
+1,2305843009213693951,4,3,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+2,2305843009213693951,8,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+3,2305843009213693951,16,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+4,2305843009213693951,32,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+5,2305843009213693951,48,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+6,2305843009213693951,64,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+7,2305843009213693951,4,3,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+8,2305843009213693951,8,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+9,2305843009213693951,16,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+10,2305843009213693951,32,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+11,2305843009213693951,48,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"
+12,2305843009213693951,64,4,0.05,sha256,1.0,0.0,1600,"CONFIG-derived deterministic rule replay; proxy only, not network"

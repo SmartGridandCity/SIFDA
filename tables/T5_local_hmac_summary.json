@@ -1,0 +1,10 @@
+{
+  "seed": 20261110,
+  "samples": 1600,
+  "p50_ns": 3838.0,
+  "p95_ns": 6995.549999999999,
+  "p99_ns": 19839.609999999975,
+  "min_ns": 3747,
+  "max_ns": 164083,
+  "scope": "local single-operation HMAC-SHA256 timings, not network delays"
+}

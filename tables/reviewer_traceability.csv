@@ -1,0 +1,17 @@
+id,texte court,décision,modification manuscrit,cellule/test/figure,statut,vérifié par exécution
+R1.1,BLS/Schnorr comparison,voir note proposée et preuve simulée,Table 2/8 and §6.6: qualitative family matrix; §6.6: primitive microbench,QUALITATIVE; PRIMITIVE_BENCH; E4 local baselines,PARTIEL,oui
+R1.2,detection vs recovery,voir note proposée et preuve simulée,§2.5: text proposed; E1/E2 semantics explicitly scoped,proposed §2.5; E1_EXEC/E2 comparison,PARTIEL,oui
+R1.3,complete explicit simulation parameters,voir note proposée et preuve simulée,§6.2/§6.3: SIM_PARAMS and sweep config; Tables 6/7 proposed,SIM_PARAMS.csv/params_run.json,ACCEPT,oui
+R1.4,code availability artifact,voir note proposée et preuve simulée,Code availability: proposed notebook/version/seeds/output statement; authors create repository,Code availability proposal; external deposit unresolved,PARTIEL,non
+R1.5,cycle timing percentiles,voir note proposée et preuve simulée,"§6.3/Fig.6: per-cycle CSV, p50/p95/p99, boxplot","E3 CSV, p50/p95/p99, boxplot",ACCEPT,oui
+R1.6,four fault injections and CIs,voir note proposée et preuve simulée,Tables 5/7/§6.4: four deterministic injections; add measured-realism caveat,E1_EXEC summary/trajectory; deterministic,PARTIEL,oui
+R1.7,FPR vs delta and Eq. (1) / Eq. (14),voir note proposée et preuve simulée,"Eq. (1) / Eq. (14)/Table 7: simulated lognormal distribution [À VÉRIFIER], empirical resample vs formula",E2_empirical_vs_eq14_model.csv and simulated latency samples,PARTIEL,oui
+R1.8,same-host baselines + PBFT model,voir note proposée et preuve simulée,§6.6/Table 8: Ed25519/HMAC same host; PBFT model only,E4 baseline CSV + qualitative comparison; PBFT labeled model,PARTIEL,oui
+R1.9,busy wait vs polling vs event,voir note proposée et preuve simulée,Table 6/§6.5: thread synchronization experiment and GIL limits,E5_sync_comparison.csv; local threads,ACCEPT,oui
+R2.1,v1 attacks; v2 binding model,voir note proposée et preuve simulée,Algorithms 2/3; Tables 4/5/8: gate + expected-share model; limitations,T1/T2 reproduce v1; v2 gate model tests below,PARTIEL,oui
+R2.2,remove unsupported PQ/A1,voir note proposée et preuve simulée,Abstract/keywords/Table 2/Table 8/§8: withdraw PQ/A1 claims; interpolation test,INTERPOLATION_TEST below; no security reduction,ACCEPT,oui
+R2.3,rule for every GlobalKey epoch,voir note proposée et preuve simulée,"Eq.(1)/(3), Alg.1/3: chained public rule; gate share requirement",T6 chain consistency; T7 gate check,PARTIEL,oui
+R2.4,one latency/state convention,voir note proposée et preuve simulée,"Abstract/Tables 6/7/§7.3/Eq. (1) / Eq. (14): N-step writes, local parallel check",VERIFY_STATES + formula test,ACCEPT,oui
+R2.5,"verifiable turns, medium, monotonic timeout",voir note proposée et preuve simulée,"§4.4/Alg.2/Table 4: CAS+MAC, append/versioning, monotonic timeout",outturn_rejected + timeout tests,PARTIEL,oui
+R2.6,log-log fit and adverse paths,voir note proposée et preuve simulée,"§6.3/Fig.5-6/§7.3: N=4..64 k=4 measured, fit+CI, timeout/mismatch",E3 loglog fit JSON; timeout and tamper rows in E1,PARTIEL,oui
+R2.7,fix refs; threshold/PVSS qualitative table,voir note proposée et preuve simulée,§2.2/§2.5 refs; Table 2/8: threshold signatures + PVSS qualitative,QUALITATIVE; bibliography metadata partially unverified,PARTIEL,oui

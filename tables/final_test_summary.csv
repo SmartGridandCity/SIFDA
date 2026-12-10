@@ -1,0 +1,21 @@
+test,verdict
+sanity: output shapes,PASS
+sanity: deterministic E1 replay from zero,PASS
+math: p prime and modular closure,PASS
+math: degree/shape constraints,PASS
+math: interpolation numerical recovery,PASS
+crypto primitive: HMAC/hash repeatability,PASS
+crypto: replay of accepted commit rejected,PASS
+crypto: out-of-order writer rejected,PASS
+security: falsified MAC tag rejected by gate_commit_expected,PASS
+security v1: differencing attack reproduced (expected vulnerability),PASS
+security v1: last writer forgery reproduced (expected vulnerability),PASS
+security v2 model: last writer without sealed share rejected,PASS
+security v2 model: unsealed difference attack rejected by commitment gate,PASS
+Eq. (1)/Eq. (14) convention: exponent equals N assembly steps,PASS
+E1: 30 seeds each scenario,PASS
+E1: all four injected faults detected,PASS
+E3: finite loglog fit and CI,PASS
+R2.5: positive monotonic timeout / out-of-turn,PASS
+traceability: calculated status; Code availability no,PASS
+PDF audit: status computed from evidence,PASS

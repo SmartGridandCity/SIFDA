@@ -1,0 +1,10 @@
+Delta_seconds,simulated_single_operation_tail,N_parallel_steps,Eq14_cycle_timeout_probability,bootstrap95_low,bootstrap95_high,latency_samples,source,parameters_status
+0.0010294683976279733,0.9,8,0.99999999,0.9999999694097714,0.9999999972750947,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.001277374313097273,0.8,8,0.99999744,0.9999941269058468,0.9999988980039424,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.0016276152713529163,0.65,8,0.9997748124609375,0.9996342571332968,0.9998716475500465,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.0019839444669008653,0.5,8,0.99609375,0.9941997125987289,0.997297367423016,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.002421642797758686,0.35,8,0.9681355187109375,0.9586214794172817,0.976152239421298,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.0030979654997038046,0.2,8,0.8322278399999999,0.7992954070009878,0.859007958418307,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.0037753709759430418,0.1,8,0.5695327899999999,0.5086751247753277,0.6258104475413999,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.0043727813204428555,0.05,8,0.33657956871093775,0.2803910473961822,0.39366591400466067,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports
+0.006140893731449319,0.01,8,0.07725530557207994,0.044123959532304524,0.1138854984574269,1600,SIMULATED lognormal; not measured/network,[À VÉRIFIER] absent from PDF reference exports

@@ -1,0 +1,5 @@
+famille,qui vérifie,perte de part,cible publique?,mesure
+SIFDA v2 (ce notebook),write-gate; une vérification MAC par écriture + comparaison finale,timeout / cycle incomplet,"oui, hash-chain modèle",implémentation de simulation locale; pas prototype natif historique
+Ed25519 (substitut signatures individuelles),vérificateur; une signature par writer,signature absente/rejetée,message public,"Ed25519 individual sign+verify, locally measured"
+Schnorr/BLS agrégées/multisignatures,vérificateur agrégé; détails dépendent du schéma,agrégat incomplet/rejeté,message public typiquement,non mesuré; bibliothèque d’agrégation non disponible/détectée
+PBFT,réplicas selon protocole; quorum,tolérance conditionnée au quorum,état répliqué,"modèle analytique de messages O(N²), pas PBFT réel"

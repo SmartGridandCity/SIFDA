@@ -1,0 +1,7 @@
+référence,description,action,validation
+"Boneh, Lynn, Shacham (2004)",BLS short signatures,Ajout comparatif,[À VÉRIFIER: titre/venue/pages exacts]
+Schnorr (1991),signature scheme,Ajout comparatif,[À VÉRIFIER: référence bibliographique exacte]
+Chandra–Toueg (1996),unreliable failure detectors,"Utiliser pour détecteurs, pas récupération",PDF [37]; confirmer notice avant soumission
+Castro–Liskov (1999),Practical Byzantine Fault Tolerance,Référence PBFT,PDF [7] semble référence correspondante; vérifier format
+Schoenmakers (1999),PVSS,Famille ajoutée qualitativement,[À VÉRIFIER: titre/venue/pages exacts]
+Sedghighadikolaei & Yavuz (2025),threshold-signature survey,PDF [26] doit soutenir uniquement signatures à seuil,corriger affectation actuelle [À VÉRIFIER]

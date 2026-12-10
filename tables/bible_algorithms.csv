@@ -1,0 +1,4 @@
+algorithme,pseudo-code proposé,note/hypothèse
+Alg.1 — init / corrigé,"Pour chaque epoch: dériver G_t, IV_t, schedule depuis seed chain public; enregistrer commitment de contribution dans service de confiance.",Note: le seed seul ne prouve pas l’intégrité de part.
+Alg.2 — assembly / corrigé,"Gate exige CAS(expected epoch, STEP, writer), delta correspondant à part scellée, MAC valide; commit versionné atomique; timeout monotone Δ.",Registre append/versioned; out-of-turn/replay rejetés.
+Alg.3 — verify / corrigé,"Après N commits, chaque nœud vérifie localement en parallèle Eq.(3), émet ALERT mismatch ou NEXT_EPOCH; timeout sur absence de commit.",N étapes d’assemblage; vérification locale parallèle.

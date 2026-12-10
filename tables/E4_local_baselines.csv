@@ -1,0 +1,73 @@
+N,repeat,method,time_ms,kind
+4,0,HMAC-SHA256 per writer,0.035088,temps local de boucle Python
+4,0,"Ed25519 individual sign+verify, locally measured",2.88101,temps local de boucle Python
+4,1,HMAC-SHA256 per writer,0.0415,temps local de boucle Python
+4,1,"Ed25519 individual sign+verify, locally measured",0.822156,temps local de boucle Python
+4,2,HMAC-SHA256 per writer,0.018487,temps local de boucle Python
+4,2,"Ed25519 individual sign+verify, locally measured",0.828682,temps local de boucle Python
+4,3,HMAC-SHA256 per writer,0.017576,temps local de boucle Python
+4,3,"Ed25519 individual sign+verify, locally measured",0.81552,temps local de boucle Python
+4,4,HMAC-SHA256 per writer,0.017757,temps local de boucle Python
+4,4,"Ed25519 individual sign+verify, locally measured",0.819414,temps local de boucle Python
+4,5,HMAC-SHA256 per writer,0.01694,temps local de boucle Python
+4,5,"Ed25519 individual sign+verify, locally measured",0.847218,temps local de boucle Python
+4,6,HMAC-SHA256 per writer,0.018546,temps local de boucle Python
+4,6,"Ed25519 individual sign+verify, locally measured",0.831925,temps local de boucle Python
+4,7,HMAC-SHA256 per writer,0.017067,temps local de boucle Python
+4,7,"Ed25519 individual sign+verify, locally measured",0.819063,temps local de boucle Python
+4,8,HMAC-SHA256 per writer,0.016307,temps local de boucle Python
+4,8,"Ed25519 individual sign+verify, locally measured",0.832236,temps local de boucle Python
+4,9,HMAC-SHA256 per writer,0.020301,temps local de boucle Python
+4,9,"Ed25519 individual sign+verify, locally measured",0.836642,temps local de boucle Python
+4,10,HMAC-SHA256 per writer,0.017534,temps local de boucle Python
+4,10,"Ed25519 individual sign+verify, locally measured",0.83816,temps local de boucle Python
+4,11,HMAC-SHA256 per writer,0.018468,temps local de boucle Python
+4,11,"Ed25519 individual sign+verify, locally measured",0.810698,temps local de boucle Python
+16,0,HMAC-SHA256 per writer,0.073059,temps local de boucle Python
+16,0,"Ed25519 individual sign+verify, locally measured",3.231843,temps local de boucle Python
+16,1,HMAC-SHA256 per writer,0.058795,temps local de boucle Python
+16,1,"Ed25519 individual sign+verify, locally measured",3.316359,temps local de boucle Python
+16,2,HMAC-SHA256 per writer,0.063357,temps local de boucle Python
+16,2,"Ed25519 individual sign+verify, locally measured",3.277776,temps local de boucle Python
+16,3,HMAC-SHA256 per writer,0.060902,temps local de boucle Python
+16,3,"Ed25519 individual sign+verify, locally measured",3.307027,temps local de boucle Python
+16,4,HMAC-SHA256 per writer,0.060442,temps local de boucle Python
+16,4,"Ed25519 individual sign+verify, locally measured",3.265619,temps local de boucle Python
+16,5,HMAC-SHA256 per writer,0.058374,temps local de boucle Python
+16,5,"Ed25519 individual sign+verify, locally measured",3.281713,temps local de boucle Python
+16,6,HMAC-SHA256 per writer,0.066818,temps local de boucle Python
+16,6,"Ed25519 individual sign+verify, locally measured",3.335802,temps local de boucle Python
+16,7,HMAC-SHA256 per writer,0.067678,temps local de boucle Python
+16,7,"Ed25519 individual sign+verify, locally measured",3.274321,temps local de boucle Python
+16,8,HMAC-SHA256 per writer,0.059937,temps local de boucle Python
+16,8,"Ed25519 individual sign+verify, locally measured",3.288872,temps local de boucle Python
+16,9,HMAC-SHA256 per writer,0.061735,temps local de boucle Python
+16,9,"Ed25519 individual sign+verify, locally measured",3.960726,temps local de boucle Python
+16,10,HMAC-SHA256 per writer,0.076025,temps local de boucle Python
+16,10,"Ed25519 individual sign+verify, locally measured",3.281674,temps local de boucle Python
+16,11,HMAC-SHA256 per writer,0.065043,temps local de boucle Python
+16,11,"Ed25519 individual sign+verify, locally measured",3.260676,temps local de boucle Python
+64,0,HMAC-SHA256 per writer,0.23726,temps local de boucle Python
+64,0,"Ed25519 individual sign+verify, locally measured",13.312241,temps local de boucle Python
+64,1,HMAC-SHA256 per writer,0.245983,temps local de boucle Python
+64,1,"Ed25519 individual sign+verify, locally measured",13.700512,temps local de boucle Python
+64,2,HMAC-SHA256 per writer,0.251982,temps local de boucle Python
+64,2,"Ed25519 individual sign+verify, locally measured",13.207557,temps local de boucle Python
+64,3,HMAC-SHA256 per writer,0.249558,temps local de boucle Python
+64,3,"Ed25519 individual sign+verify, locally measured",13.723813,temps local de boucle Python
+64,4,HMAC-SHA256 per writer,0.244492,temps local de boucle Python
+64,4,"Ed25519 individual sign+verify, locally measured",13.655167,temps local de boucle Python
+64,5,HMAC-SHA256 per writer,0.245771,temps local de boucle Python
+64,5,"Ed25519 individual sign+verify, locally measured",13.162778,temps local de boucle Python
+64,6,HMAC-SHA256 per writer,0.240354,temps local de boucle Python
+64,6,"Ed25519 individual sign+verify, locally measured",13.262093,temps local de boucle Python
+64,7,HMAC-SHA256 per writer,0.239062,temps local de boucle Python
+64,7,"Ed25519 individual sign+verify, locally measured",12.966391,temps local de boucle Python
+64,8,HMAC-SHA256 per writer,0.236335,temps local de boucle Python
+64,8,"Ed25519 individual sign+verify, locally measured",13.056465,temps local de boucle Python
+64,9,HMAC-SHA256 per writer,0.246954,temps local de boucle Python
+64,9,"Ed25519 individual sign+verify, locally measured",13.052092,temps local de boucle Python
+64,10,HMAC-SHA256 per writer,0.240195,temps local de boucle Python
+64,10,"Ed25519 individual sign+verify, locally measured",13.351173,temps local de boucle Python
+64,11,HMAC-SHA256 per writer,0.238929,temps local de boucle Python
+64,11,"Ed25519 individual sign+verify, locally measured",13.00034,temps local de boucle Python

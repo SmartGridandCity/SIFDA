@@ -1,0 +1,7 @@
+section,avant (résumé),après (résumé),commentaire
+§2.5,Confond positionnement et garanties; citation [26] inadaptée,Distinguer détection/récupération; lier E1/E2 prudemment à Chandra–Toueg [37].,R1.2/R2.7
+§3.3/§4.4,Attribution/turn enforcement supposés sans authentification,Gate CAS + MAC attributable et hypothèse service trusted explicites.,R2.1/R2.5
+§4.2/Eq. (1) / Eq. (14)/§7.3,2N étapes et latence incohérentes avec comparaison parallèle,Conserver N writes/steps et final local verification parallel; utiliser même N dans Eq. (1) / Eq. (14).,R2.4
+§5.1–5.2/A1,Post-quantum allégué sans réduction; réel vs corps fini,Retirer PQ/A1 et conclure qu’interpolation sur Fp est possible sous données suffisantes.,R2.2
+§6.2–6.6/Tables 6–8,Mesures natives / scénarios manquants / table quantitative non comparable,Remplacer par résultats simulateur Python; mesures locales étiquetées; Table 8 qualitative.,R1.3–1.9/R2.6/R2.7
+Code availability,«Algorithms are available in this work» uniquement,"Texte proposé notebook v3, seeds, outputs, versions et placeholder dépôts par auteurs.",R1.4

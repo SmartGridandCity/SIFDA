@@ -1,0 +1,5 @@
+scenario,trials,detections,detection_rate,rate_ci95_low,rate_ci95_high,mean_steps,mean_steps_ci95_low,mean_steps_ci95_high,interpretation
+missing-data,30,30,1.0,1.0,1.0,8.0,8.0,8.0,deterministic simulation; 30/30 is not a performance estimate; bootstrap describes seeds only
+tampering,30,30,1.0,1.0,1.0,1.0,1.0,1.0,deterministic simulation; 30/30 is not a performance estimate; bootstrap describes seeds only
+replay,30,30,1.0,1.0,1.0,2.0,2.0,2.0,deterministic simulation; 30/30 is not a performance estimate; bootstrap describes seeds only
+out-of-order write,30,30,1.0,1.0,1.0,1.0,1.0,1.0,deterministic simulation; 30/30 is not a performance estimate; bootstrap describes seeds only

@@ -1,0 +1,6 @@
+controle,resultat
+"couples (degré, t) couverts exactement : t in 2..d+1",True
+récupération exacte avec t parts pour toutes les lignes polynomiales,False
+ambiguïté observée avec t-1 parts (taux),1.0
+doublon rejeté (taux),1.0
+"niveaux de corruption 0,1,2 présents",True

@@ -1,0 +1,10 @@
+emplacement PDF,constat textuel extrait,incohérence/action,vérifié par exécution
+§2.4 / A1 / Eq.(4–9),"Real-valued roots, polynomial interpolation admitted; no finite-field reduction",Notebook finite-field interpolation shows recoverability in toy setting; withdraw post-quantum/A1 claim,oui
+§2.5 / [26] / [37],[26] threshold-signature survey cited in intrusion/window claims; [37] failure-detector reference,citation [26] misplaced; replace §2.5 with detection/recovery qualification,oui
+"§3.3 adversary / Tables 4,5","Writes said attributable/turn controlled, but §4.4 says no auth; anonymous writes","source contradiction; gate+MAC/commitment is new model, not validated original mechanism",oui
+§4.2 / Alg.3 / Eq. (1) / Eq. (14),2N phases but local parallel verification; N exponent,choose N assembly + parallel final check convention; revise latency claims,oui
+§4.4 / Alg.2,claims turn enforcement then denies auth; Lamport minus wall-clock for Δ,dimensionally invalid; use monotonic seconds and verifiable CAS,oui
+§5.2 / Eq.(1),GlobalKey/public target evolution ambiguous in protocol,define explicit deterministic epoch seed/target rule in proposed Alg.1,oui
+"§6.2–6.3 / Tables 6,7 / Fig.6","laptop/native implementation claims, no adversarial runs, range inconsistencies",new simulation runs local Python; avoid asserting correspondence to article measurements,oui
+§6.6 / Table 8,asymptotic quantitative mix and missing threshold/PVSS/BLS/Schnorr,replace with qualitative common-base classification,oui
+Code availability,“Algorithms are available in this work” only,notebook is generated artifact; public deposit still absent,non

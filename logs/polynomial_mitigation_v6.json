@@ -1,0 +1,48 @@
+{
+  "seed": 1563189545,
+  "repetitions": 80,
+  "degree_sweep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "threshold_definition": "balayage indépendant t=2..d+1 pour chaque degré d, d<=10",
+  "pivot_criterion": "récupération exacte avec t parts ; ambiguïté avec t-1 parts ; doublon rejeté",
+  "interpretation": "simulation empirique jouet ; aucune preuve cryptographique",
+  "limitations": "remplacement par le dernier écrivain et différenciation des écritures successives exigent un write gate externe et une authentification",
+  "outputs": [
+    "polynomial_mitigation_v6.csv",
+    "polynomial_mitigation_summary_v6.csv",
+    "polynomial_tests_v6.csv",
+    "polynomial_recovery_v6.png"
+  ],
+  "empirical_control_results": [
+    {
+      "controle": "couples (degré, t) couverts exactement : t in 2..d+1",
+      "resultat": true
+    },
+    {
+      "controle": "récupération exacte avec t parts pour toutes les lignes polynomiales",
+      "resultat": false
+    },
+    {
+      "controle": "ambiguïté observée avec t-1 parts (taux)",
+      "resultat": 1.0
+    },
+    {
+      "controle": "doublon rejeté (taux)",
+      "resultat": 1.0
+    },
+    {
+      "controle": "niveaux de corruption 0,1,2 présents",
+      "resultat": true
+    }
+  ]
+}
